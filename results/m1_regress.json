@@ -1,0 +1,200 @@
+{
+ "checks": {
+  "UNSW|ADWIN": {
+   "new": {
+    "P_after": 0.3812,
+    "P_early": 0.38
+   },
+   "bench": {
+    "P_after": 0.3812,
+    "P_early": 0.38
+   },
+   "match": true
+  },
+  "UNSW|PageHinkley": {
+   "new": {
+    "P_after": 0.4259,
+    "P_early": 0.1741
+   },
+   "bench": {
+    "P_after": 0.4259,
+    "P_early": 0.1741
+   },
+   "match": true
+  },
+  "UNSW|HDDM_A": {
+   "new": {
+    "P_after": 0.3247,
+    "P_early": 0.1847
+   },
+   "bench": {
+    "P_after": 0.3247,
+    "P_early": 0.1847
+   },
+   "match": true
+  },
+  "UNSW|HDDM_W": {
+   "new": {
+    "P_after": 0.2635,
+    "P_early": 0.0
+   },
+   "bench": {
+    "P_after": 0.2635,
+    "P_early": 0.0
+   },
+   "match": true
+  },
+  "UNSW|KSWIN": {
+   "new": {
+    "P_after": 0.2271,
+    "P_early": 0.5376
+   },
+   "bench": {
+    "P_after": 0.2271,
+    "P_early": 0.5376
+   },
+   "match": true
+  },
+  "UNSW|CUSUM": {
+   "new": {
+    "P_after": 0.2082,
+    "P_early": 0.7918
+   },
+   "bench": {
+    "P_after": 0.2082,
+    "P_early": 0.7918
+   },
+   "match": true
+  },
+  "UNSW|CTM_power": {
+   "new": {
+    "P_after": 0.3447,
+    "P_early": 0.4294
+   },
+   "bench": {
+    "P_after": 0.3447,
+    "P_early": 0.4294
+   },
+   "match": true
+  },
+  "UNSW|CTM_day": {
+   "new": {
+    "P_after": 0.0,
+    "P_early": 0.0
+   },
+   "bench": {
+    "P_after": 0.0,
+    "P_early": 0.0
+   },
+   "match": true
+  },
+  "CIC|ADWIN": {
+   "new": {
+    "P_after": 0.6683,
+    "P_early": 0.1898
+   },
+   "bench": {
+    "P_after": 0.6683,
+    "P_early": 0.1898
+   },
+   "match": true
+  },
+  "CIC|PageHinkley": {
+   "new": {
+    "P_after": 0.62,
+    "P_early": 0.062
+   },
+   "bench": {
+    "P_after": 0.62,
+    "P_early": 0.062
+   },
+   "match": true
+  },
+  "CIC|HDDM_A": {
+   "new": {
+    "P_after": 0.4995,
+    "P_early": 0.0766
+   },
+   "bench": {
+    "P_after": 0.4995,
+    "P_early": 0.0766
+   },
+   "match": true
+  },
+  "CIC|HDDM_W": {
+   "new": {
+    "P_after": 0.3737,
+    "P_early": 0.0005
+   },
+   "bench": {
+    "P_after": 0.3737,
+    "P_early": 0.0005
+   },
+   "match": true
+  },
+  "CIC|KSWIN": {
+   "new": {
+    "P_after": 0.4341,
+    "P_early": 0.5654
+   },
+   "bench": {
+    "P_after": 0.4341,
+    "P_early": 0.5654
+   },
+   "match": true
+  },
+  "CIC|CUSUM": {
+   "new": {
+    "P_after": 0.3371,
+    "P_early": 0.6629
+   },
+   "bench": {
+    "P_after": 0.3371,
+    "P_early": 0.6629
+   },
+   "match": true
+  },
+  "CIC|CTM_power": {
+   "new": {
+    "P_after": 0.7244,
+    "P_early": 0.2556
+   },
+   "bench": {
+    "P_after": 0.7244,
+    "P_early": 0.2556
+   },
+   "match": true
+  },
+  "CIC|CTM_day": {
+   "new": {
+    "P_after": 0.0,
+    "P_early": 0.0
+   },
+   "bench": {
+    "P_after": 0.0,
+    "P_early": 0.0
+   },
+   "match": true
+  },
+  "CIC|CTM_block180": {
+   "new": {
+    "P_after": 0.0102,
+    "P_early": 0.0
+   },
+   "bench": {
+    "P_after": 0.0102,
+    "P_early": 0.0
+   },
+   "match": true
+  }
+ },
+ "required": [
+  "PageHinkley",
+  "CTM_power"
+ ],
+ "verdict": "MATCH",
+ "all_match": true,
+ "script_sha256": "d40b4e03ef38e01831a40b5b968942fde23b70dbfa4f213c8a3edb3c9cd6ac2f",
+ "m1_lib_sha256": "e4946b0c5daa2bc70c3bf9d349abdff596e66894d51e0d3a9e64a8bba174ec40",
+ "runtime_s": 425.5
+}

@@ -1,0 +1,290 @@
+{
+ "dataset": "UNSW",
+ "n": 17,
+ "devices": [
+  "Smart Things",
+  "Amazon Echo",
+  "Netatmo Welcome",
+  "TP-Link Cam",
+  "Samsung SmartCam",
+  "Dropcam",
+  "Insteon Camera",
+  "Withings Baby Monitor",
+  "Belkin Wemo switch",
+  "TP-Link Smart plug",
+  "iHome",
+  "Belkin Wemo motion",
+  "Netatmo weather",
+  "Withings Aura",
+  "LiFX Bulb",
+  "Triby Speaker",
+  "PIX-STAR frame"
+ ],
+ "a5_drop": [
+  "Insteon Camera",
+  "LiFX Bulb",
+  "Withings Aura",
+  "iHome"
+ ],
+ "n_mon_days": 16,
+ "pi": {
+  "A": {
+   "Smart Things": 0.0,
+   "Amazon Echo": 0.0,
+   "Netatmo Welcome": 0.0,
+   "TP-Link Cam": 1.0,
+   "Samsung SmartCam": 0.0,
+   "Dropcam": 0.0,
+   "Insteon Camera": 0.0,
+   "Withings Baby Monitor": 1.0,
+   "Belkin Wemo switch": 0.0,
+   "TP-Link Smart plug": 0.0,
+   "iHome": 0.0,
+   "Belkin Wemo motion": 0.0,
+   "Netatmo weather": 0.0,
+   "Withings Aura": 0.0,
+   "LiFX Bulb": 0.0,
+   "Triby Speaker": 0.0,
+   "PIX-STAR frame": 0.0
+  },
+  "D": {
+   "Smart Things": 0.0,
+   "Amazon Echo": 0.0,
+   "Netatmo Welcome": 0.0,
+   "TP-Link Cam": 0.065,
+   "Samsung SmartCam": 0.0,
+   "Dropcam": 0.0,
+   "Insteon Camera": 0.0,
+   "Withings Baby Monitor": 0.055,
+   "Belkin Wemo switch": 0.0,
+   "TP-Link Smart plug": 0.0,
+   "iHome": 0.0,
+   "Belkin Wemo motion": 0.03,
+   "Netatmo weather": 0.115,
+   "Withings Aura": 0.0,
+   "LiFX Bulb": 0.0,
+   "Triby Speaker": 0.03,
+   "PIX-STAR frame": 0.0
+  },
+  "first_alarm_day_A": {
+   "Smart Things": -1,
+   "Amazon Echo": -1,
+   "Netatmo Welcome": -1,
+   "TP-Link Cam": 10,
+   "Samsung SmartCam": -1,
+   "Dropcam": -1,
+   "Insteon Camera": -1,
+   "Withings Baby Monitor": 11,
+   "Belkin Wemo switch": -1,
+   "TP-Link Smart plug": -1,
+   "iHome": -1,
+   "Belkin Wemo motion": -1,
+   "Netatmo weather": -1,
+   "Withings Aura": -1,
+   "LiFX Bulb": -1,
+   "Triby Speaker": -1,
+   "PIX-STAR frame": -1
+  }
+ },
+ "pc": {
+  "1": {
+   "P_within3_by_dev": {
+    "Smart Things": 0.0,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 0.0,
+    "TP-Link Cam": 0.08,
+    "Samsung SmartCam": 0.0,
+    "Dropcam": 0.0,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 0.06,
+    "Belkin Wemo switch": 0.0,
+    "TP-Link Smart plug": 0.005,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 0.04,
+    "Netatmo weather": 0.045,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 0.025,
+    "PIX-STAR frame": 0.0
+   },
+   "P_early_by_dev": {
+    "Smart Things": 0.0,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 0.0,
+    "TP-Link Cam": 0.01,
+    "Samsung SmartCam": 0.0,
+    "Dropcam": 0.0,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 0.0,
+    "Belkin Wemo switch": 0.0,
+    "TP-Link Smart plug": 0.0,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 0.005,
+    "Netatmo weather": 0.005,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 0.0,
+    "PIX-STAR frame": 0.0
+   }
+  },
+  "2": {
+   "P_within3_by_dev": {
+    "Smart Things": 0.015,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 0.015,
+    "TP-Link Cam": 0.105,
+    "Samsung SmartCam": 0.02,
+    "Dropcam": 0.005,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 0.02,
+    "Belkin Wemo switch": 0.01,
+    "TP-Link Smart plug": 0.015,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 0.08,
+    "Netatmo weather": 0.08,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 0.015,
+    "PIX-STAR frame": 0.005
+   },
+   "P_early_by_dev": {
+    "Smart Things": 0.0,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 0.0,
+    "TP-Link Cam": 0.015,
+    "Samsung SmartCam": 0.0,
+    "Dropcam": 0.0,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 0.0,
+    "Belkin Wemo switch": 0.0,
+    "TP-Link Smart plug": 0.0,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 0.005,
+    "Netatmo weather": 0.02,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 0.0,
+    "PIX-STAR frame": 0.0
+   }
+  },
+  "4": {
+   "P_within3_by_dev": {
+    "Smart Things": 0.025,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 0.04,
+    "TP-Link Cam": 0.24,
+    "Samsung SmartCam": 0.02,
+    "Dropcam": 0.025,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 0.13,
+    "Belkin Wemo switch": 0.025,
+    "TP-Link Smart plug": 0.025,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 0.16,
+    "Netatmo weather": 0.175,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 0.105,
+    "PIX-STAR frame": 0.01
+   },
+   "P_early_by_dev": {
+    "Smart Things": 0.0,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 0.0,
+    "TP-Link Cam": 0.02,
+    "Samsung SmartCam": 0.0,
+    "Dropcam": 0.0,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 0.0,
+    "Belkin Wemo switch": 0.0,
+    "TP-Link Smart plug": 0.0,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 0.01,
+    "Netatmo weather": 0.005,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 0.0,
+    "PIX-STAR frame": 0.0
+   }
+  }
+ },
+ "summary": {
+  "main": {
+   "n": 17,
+   "A": {
+    "mean_pi": 0.1176,
+    "k": 2,
+    "n": 17,
+    "holds_alpha": false
+   },
+   "D": {
+    "mean_pi": 0.0174,
+    "k": 0,
+    "n": 17,
+    "holds_alpha": true
+   },
+   "pc": {
+    "1": {
+     "P_within3": 0.015,
+     "P_early": 0.0012
+    },
+    "2": {
+     "P_within3": 0.0226,
+     "P_early": 0.0024
+    },
+    "4": {
+     "P_within3": 0.0576,
+     "P_early": 0.0021
+    }
+   }
+  },
+  "n13_subset_of_n17_run": {
+   "n": 13,
+   "A": {
+    "mean_pi": 0.1538,
+    "k": 2,
+    "n": 13,
+    "holds_alpha": false
+   },
+   "D": {
+    "mean_pi": 0.0227,
+    "k": 0,
+    "n": 13,
+    "holds_alpha": true
+   },
+   "pc": {
+    "1": {
+     "P_within3": 0.0196,
+     "P_early": 0.0015
+    },
+    "2": {
+     "P_within3": 0.0296,
+     "P_early": 0.0031
+    },
+    "4": {
+     "P_within3": 0.0754,
+     "P_early": 0.0027
+    }
+   }
+  }
+ },
+ "meta": {
+  "spec_sha256": "2e2b2a71e351cf407eca1fb23197f2feac12a153bd9bc3e67b90647e4e8e8b0c",
+  "script_sha256": "36ed42c57c071eaf3e9b368c1847575edfdc8491d654c2f6c8af33cc49f53f0d",
+  "common_sha256": "b8287f1ba73c118a6f23b2951fbeb0c944dadc129ca34ce78e32ca0c0d76b90e",
+  "h15lib_sha256": "2d5c5d6c47888cfc27acb9048036601dd1be9bb496b80343438c06ef13111b71",
+  "pa1_pilot_sha256": "4a76d29a68522520d1349eba463cf4a9103510a90dd71d22712da09ec26cddfd",
+  "seed": 20261212,
+  "alpha": 0.05,
+  "R": 200,
+  "versions": {
+   "python": "3.11.9",
+   "numpy": "2.4.6",
+   "scipy": "1.16.3",
+   "sklearn": "1.8.0",
+   "numba": "0.65.1"
+  },
+  "data_src_sha256": "ffaa5711cf81fa20036163386e4f43f1acba9b29da1cec7f6d45c353def047c0",
+  "runtime_s": 134.3
+ }
+}

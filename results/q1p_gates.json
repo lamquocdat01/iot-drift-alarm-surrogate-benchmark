@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-12T16:06+07:00",
+ "spec_sha256": "2e2b2a71e351cf407eca1fb23197f2feac12a153bd9bc3e67b90647e4e8e8b0c",
+ "scripts_sha256": {
+  "q1p_common.py": "b8287f1ba73c118a6f23b2951fbeb0c944dadc129ca34ce78e32ca0c0d76b90e",
+  "q1p_v.py": "888f3216f15bc3785b9054225b4d388b871e5febe6a6f21a6ec7444f6b9ae2c3",
+  "q1p_a.py": "d537293e43008ecde355c9cee4d453f2f2ab730b81bc947bc38ebdcc2c6dc918",
+  "q1p_f.py": "36ed42c57c071eaf3e9b368c1847575edfdc8491d654c2f6c8af33cc49f53f0d",
+  "q1p_gates.py": "126454ba7403214b4473ecac693fdecb57e418b2cffa3cddc4e053ca363da51d",
+  "bench_data.py": "e324b6b5889868e33e25e1ef96a629723934e93c428d14929a3a56d18694c991"
+ },
+ "data_sha256": {
+  "UNSW": "ffaa5711cf81fa20036163386e4f43f1acba9b29da1cec7f6d45c353def047c0",
+  "CIC": "2a1645020a77fbc9aa056f2735db6e1a29d8a39fa17a455b567459d3d7c3d966"
+ },
+ "inputs_sha256": {
+  "q1p_V_UNSW.json": "46fb436e2aeddd7356b351b4b0056d497b7dcd41cabbed88b3d2ff829983d002",
+  "q1p_V_CIC.json": "fd258e612f523d59e296c4b58464f961d8e4af94e3b64379232dbe107f980bc0",
+  "q1p_A_UNSW.json": "c7824ca0da70f3e9a0609c53866a80d54ae2b62d4ef3b350d70492d1a3ab0f4b",
+  "q1p_A_CIC.json": "60625b8fb797a343c300f278c647839805f17eeb7e3df5eb2a2fc2761459b522",
+  "q1p_F_UNSW.json": "0d3430378ea865e73eb58a94a3b45769200905ecd64fd360e7cb848ecfe1cc19",
+  "q1p_F_CIC.json": "af0008e1437af06a6122a21a383015cd44f64b6b33aef69c5c8908af1845284a"
+ },
+ "V": {
+  "verdict": "FAIL",
+  "stop_conditions": {
+   "cov_fwd_nu5_lt_0.70_any": false,
+   "catch_4sigma_lt_0.50_any": true,
+   "median_icc_ind_lt_0.01_both": false
+  },
+  "values": {
+   "cov_fwd_nu5": {
+    "UNSW": 0.7433,
+    "CIC": 0.8699
+   },
+   "catch_4sigma": {
+    "UNSW": 0.2701,
+    "CIC": 0.4891
+   },
+   "median_icc_ind": {
+    "UNSW": 0.03130723253442164,
+    "CIC": 0.015970219778985762
+   }
+  },
+  "thresholds": {
+   "cov": 0.7,
+   "catch": 0.5,
+   "icc": 0.01,
+   "nominal_nu5": 0.8333
+  }
+ },
+ "A": {
+  "verdict": "FAIL",
+  "by_version": {
+   "prod": {
+    "UNSW": {
+     "holds_D": true,
+     "piA": 0.0,
+     "P_within2_4s": 0.0029,
+     "P_early_4s": 0.0153,
+     "pass": false
+    },
+    "CIC": {
+     "holds_D": true,
+     "piA": 0.0,
+     "P_within2_4s": 0.0022,
+     "P_early_4s": 0.0071,
+     "pass": false
+    },
+    "pass_both": false
+   },
+   "avg": {
+    "UNSW": {
+     "holds_D": true,
+     "piA": 0.0,
+     "P_within2_4s": 0.0009,
+     "P_early_4s": 0.0009,
+     "pass": false
+    },
+    "CIC": {
+     "holds_D": true,
+     "piA": 0.0,
+     "P_within2_4s": 0.0028,
+     "P_early_4s": 0.0013,
+     "pass": false
+    },
+    "pass_both": false
+   }
+  },
+  "stop_conditions": {
+   "prod_notholdD_any_AND_avg_within2_lt_0.5": false,
+   "piA_gt_0.10_any": false,
+   "piA_gt_0.10_any_by_version": {
+    "prod": false,
+    "avg": false
+   }
+  },
+  "version_passing": []
+ },
+ "F": {
+  "verdict": "FAIL",
+  "stop_conditions": {
+   "piA_gt_0.15_any": false,
+   "not_hold_D_any": false,
+   "CIC_P_within3_4s_lt_0.50": true
+  },
+  "values": {
+   "UNSW": {
+    "piA": 0.1176,
+    "kA": 2,
+    "piD": 0.0174,
+    "kD": 0,
+    "P_within3_4s": 0.0576,
+    "P_early_4s": 0.0021
+   },
+   "CIC": {
+    "piA": 0.0488,
+    "kA": 2,
+    "piD": 0.0185,
+    "kD": 0,
+    "P_within3_4s": 0.0262,
+    "P_early_4s": 0.0037
+   }
+  }
+ },
+ "decision": "No block passes => follow-up line not opened; benchmark written up unchanged"
+}

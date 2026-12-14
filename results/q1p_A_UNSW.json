@@ -1,0 +1,849 @@
+{
+ "dataset": "UNSW",
+ "n": 17,
+ "devices": [
+  "Smart Things",
+  "Amazon Echo",
+  "Netatmo Welcome",
+  "TP-Link Cam",
+  "Samsung SmartCam",
+  "Dropcam",
+  "Insteon Camera",
+  "Withings Baby Monitor",
+  "Belkin Wemo switch",
+  "TP-Link Smart plug",
+  "iHome",
+  "Belkin Wemo motion",
+  "Netatmo weather",
+  "Withings Aura",
+  "LiFX Bulb",
+  "Triby Speaker",
+  "PIX-STAR frame"
+ ],
+ "a5_drop": [
+  "Insteon Camera",
+  "LiFX Bulb",
+  "Withings Aura",
+  "iHome"
+ ],
+ "Q": 24,
+ "L": 60,
+ "dev": {
+  "Smart Things": {
+   "sigma_60": 0.036762367812516794,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.015,
+     "E": 0.02,
+     "F": 0.015
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.0,
+     "F": 0.005
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.005,
+     "avg_early": 0.005
+    },
+    "4": {
+     "prod_within2": 0.005,
+     "prod_early": 0.005,
+     "avg_within2": 0.005,
+     "avg_early": 0.005
+    }
+   }
+  },
+  "Amazon Echo": {
+   "sigma_60": 0.009148515127948136,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.065,
+     "E": 0.005,
+     "F": 0.0
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.0,
+     "F": 0.0
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.045,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.065,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.0,
+     "prod_early": 0.065,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "Netatmo Welcome": {
+   "sigma_60": 0.042488517045605904,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.025,
+     "E": 0.01,
+     "F": 0.05
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.005,
+     "E": 0.01,
+     "F": 0.005
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.005,
+     "prod_early": 0.015,
+     "avg_within2": 0.005,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.025,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.005,
+     "prod_early": 0.035,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "TP-Link Cam": {
+   "sigma_60": 0.17286179027917659,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.01,
+     "E": 0.0,
+     "F": 0.01
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.015,
+     "E": 0.005,
+     "F": 0.005
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.01,
+     "avg_within2": 0.01,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.005,
+     "prod_early": 0.005,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.005,
+     "prod_early": 0.015,
+     "avg_within2": 0.005,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "Samsung SmartCam": {
+   "sigma_60": 0.07205715763551533,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.01,
+     "E": 0.01,
+     "F": 0.03
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.005,
+     "E": 0.01,
+     "F": 0.0
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.015,
+     "avg_within2": 0.0,
+     "avg_early": 0.005
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.01,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.015,
+     "prod_early": 0.025,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "Dropcam": {
+   "sigma_60": 0.08601379894599939,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.0,
+     "F": 0.05
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.005,
+     "F": 0.0
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.005
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "Insteon Camera": {
+   "sigma_60": 0.0,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.025,
+     "E": 0.01,
+     "F": 0.01
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.005,
+     "E": 0.005,
+     "F": 0.0
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.025,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.005,
+     "prod_early": 0.01,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.005,
+     "prod_early": 0.015,
+     "avg_within2": 0.005,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "Withings Baby Monitor": {
+   "sigma_60": 0.13771642677078533,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.01,
+     "E": 0.0,
+     "F": 0.155
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.0,
+     "F": 0.02
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.005,
+     "avg_within2": 0.0,
+     "avg_early": 0.01
+    },
+    "4": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.005
+    }
+   }
+  },
+  "Belkin Wemo switch": {
+   "sigma_60": 0.009103334781136811,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.005,
+     "F": 0.025
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.0,
+     "F": 0.0
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.01,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.01,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.0,
+     "prod_early": 0.01,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "TP-Link Smart plug": {
+   "sigma_60": 0.009013082620995415,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.025,
+     "E": 0.015,
+     "F": 0.01
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.005,
+     "E": 0.0,
+     "F": 0.005
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.01,
+     "prod_early": 0.015,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.005,
+     "prod_early": 0.01,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.005,
+     "prod_early": 0.015,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "iHome": {
+   "sigma_60": 0.0,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.015,
+     "E": 0.01,
+     "F": 0.015
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.0,
+     "F": 0.005
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.03,
+     "avg_within2": 0.0,
+     "avg_early": 0.005
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.005,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.0,
+     "prod_early": 0.015,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "Belkin Wemo motion": {
+   "sigma_60": 0.03175678894817024,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.015,
+     "E": 0.02,
+     "F": 0.09
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.015,
+     "E": 0.0,
+     "F": 0.005
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.005,
+     "prod_early": 0.05,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.005,
+     "prod_early": 0.03,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.0,
+     "prod_early": 0.035,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "Netatmo weather": {
+   "sigma_60": 0.006381302071594964,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.005,
+     "F": 0.005
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.015,
+     "F": 0.005
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.005,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "Withings Aura": {
+   "sigma_60": 0.0,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.02,
+     "E": 0.02,
+     "F": 0.015
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.005,
+     "F": 0.01
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.015,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.015,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.005,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "LiFX Bulb": {
+   "sigma_60": 0.0,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.025,
+     "E": 0.01,
+     "F": 0.025
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.005,
+     "E": 0.0,
+     "F": 0.005
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.015,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.015,
+     "avg_within2": 0.005,
+     "avg_early": 0.005
+    },
+    "4": {
+     "prod_within2": 0.005,
+     "prod_early": 0.025,
+     "avg_within2": 0.0,
+     "avg_early": 0.005
+    }
+   }
+  },
+  "Triby Speaker": {
+   "sigma_60": 0.040163577982066684,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.01,
+     "E": 0.01,
+     "F": 0.005
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.0,
+     "F": 0.0
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.005,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.005,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "4": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  },
+  "PIX-STAR frame": {
+   "sigma_60": 0.013549126009568185,
+   "pi": {
+    "prod": {
+     "A": 0,
+     "D": 0.005,
+     "E": 0.02,
+     "F": 0.035
+    },
+    "avg": {
+     "A": 0,
+     "D": 0.0,
+     "E": 0.0,
+     "F": 0.0
+    }
+   },
+   "pc": {
+    "1": {
+     "prod_within2": 0.0,
+     "prod_early": 0.005,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    },
+    "2": {
+     "prod_within2": 0.0,
+     "prod_early": 0.005,
+     "avg_within2": 0.0,
+     "avg_early": 0.005
+    },
+    "4": {
+     "prod_within2": 0.0,
+     "prod_early": 0.0,
+     "avg_within2": 0.0,
+     "avg_early": 0.0
+    }
+   }
+  }
+ },
+ "summary": {
+  "main": {
+   "n": 17,
+   "prod": {
+    "A": {
+     "mean_pi": 0.0,
+     "k": 0,
+     "n": 17,
+     "holds_alpha": true
+    },
+    "D": {
+     "mean_pi": 0.0162,
+     "k": 0,
+     "n": 17,
+     "holds_alpha": true
+    },
+    "E": {
+     "mean_pi": 0.01,
+     "k": 0,
+     "n": 17,
+     "holds_alpha": true
+    },
+    "F": {
+     "mean_pi": 0.0321,
+     "k": 0,
+     "n": 17,
+     "holds_alpha": true
+    },
+    "pc": {
+     "1": {
+      "P_within2": 0.0012,
+      "P_early": 0.0153
+     },
+     "2": {
+      "P_within2": 0.0012,
+      "P_early": 0.0126
+     },
+     "4": {
+      "P_within2": 0.0029,
+      "P_early": 0.0153
+     }
+    }
+   },
+   "avg": {
+    "A": {
+     "mean_pi": 0.0,
+     "k": 0,
+     "n": 17,
+     "holds_alpha": true
+    },
+    "D": {
+     "mean_pi": 0.0032,
+     "k": 0,
+     "n": 17,
+     "holds_alpha": true
+    },
+    "E": {
+     "mean_pi": 0.0032,
+     "k": 0,
+     "n": 17,
+     "holds_alpha": true
+    },
+    "F": {
+     "mean_pi": 0.0041,
+     "k": 0,
+     "n": 17,
+     "holds_alpha": true
+    },
+    "pc": {
+     "1": {
+      "P_within2": 0.0009,
+      "P_early": 0.0009
+     },
+     "2": {
+      "P_within2": 0.0006,
+      "P_early": 0.0015
+     },
+     "4": {
+      "P_within2": 0.0009,
+      "P_early": 0.0009
+     }
+    }
+   }
+  },
+  "n13": {
+   "n": 13,
+   "prod": {
+    "A": {
+     "mean_pi": 0.0,
+     "k": 0,
+     "n": 13,
+     "holds_alpha": true
+    },
+    "D": {
+     "mean_pi": 0.0146,
+     "k": 0,
+     "n": 13,
+     "holds_alpha": true
+    },
+    "E": {
+     "mean_pi": 0.0092,
+     "k": 0,
+     "n": 13,
+     "holds_alpha": true
+    },
+    "F": {
+     "mean_pi": 0.0369,
+     "k": 0,
+     "n": 13,
+     "holds_alpha": true
+    },
+    "pc": {
+     "1": {
+      "P_within2": 0.0015,
+      "P_early": 0.0135
+     },
+     "2": {
+      "P_within2": 0.0012,
+      "P_early": 0.0131
+     },
+     "4": {
+      "P_within2": 0.0027,
+      "P_early": 0.0158
+     }
+    }
+   },
+   "avg": {
+    "A": {
+     "mean_pi": 0.0,
+     "k": 0,
+     "n": 13,
+     "holds_alpha": true
+    },
+    "D": {
+     "mean_pi": 0.0035,
+     "k": 0,
+     "n": 13,
+     "holds_alpha": true
+    },
+    "E": {
+     "mean_pi": 0.0035,
+     "k": 0,
+     "n": 13,
+     "holds_alpha": true
+    },
+    "F": {
+     "mean_pi": 0.0038,
+     "k": 0,
+     "n": 13,
+     "holds_alpha": true
+    },
+    "pc": {
+     "1": {
+      "P_within2": 0.0012,
+      "P_early": 0.0008
+     },
+     "2": {
+      "P_within2": 0.0004,
+      "P_early": 0.0015
+     },
+     "4": {
+      "P_within2": 0.0008,
+      "P_early": 0.0008
+     }
+    }
+   }
+  }
+ },
+ "meta": {
+  "spec_sha256": "2e2b2a71e351cf407eca1fb23197f2feac12a153bd9bc3e67b90647e4e8e8b0c",
+  "script_sha256": "d537293e43008ecde355c9cee4d453f2f2ab730b81bc947bc38ebdcc2c6dc918",
+  "common_sha256": "b8287f1ba73c118a6f23b2951fbeb0c944dadc129ca34ce78e32ca0c0d76b90e",
+  "h15lib_sha256": "2d5c5d6c47888cfc27acb9048036601dd1be9bb496b80343438c06ef13111b71",
+  "pa1_pilot_sha256": "4a76d29a68522520d1349eba463cf4a9103510a90dd71d22712da09ec26cddfd",
+  "seed": 20261212,
+  "alpha": 0.05,
+  "R": 200,
+  "versions": {
+   "python": "3.11.9",
+   "numpy": "2.4.6",
+   "scipy": "1.16.3",
+   "sklearn": "1.8.0",
+   "numba": "0.65.1"
+  },
+  "data_src_sha256": "ffaa5711cf81fa20036163386e4f43f1acba9b29da1cec7f6d45c353def047c0",
+  "runtime_s": 321.9
+ }
+}

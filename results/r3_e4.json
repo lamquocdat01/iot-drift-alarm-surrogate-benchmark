@@ -1,0 +1,362 @@
+{
+ "meta": {
+  "spec_sha256": "14a74e3c9698740bc2be0b408e9a296e2c9c80252f7ff3b45a09f6a0f8363434",
+  "script_sha256": "0607dfc72f62c85a09b664be9f8b9224e6555e963b3b009e0c69afe65148661b",
+  "finished": "2026-12-14 07:46:05 +0700"
+ },
+ "R": 50,
+ "UNSW": {
+  "n": 17,
+  "kswin_kcrit_aN": 20,
+  "kswin_kcrit_default": 14,
+  "h_emp_median": 16.4968,
+  "h_emp_min": 14.4235,
+  "h_emp_max": 19.6188,
+  "h_default": 11.8492,
+  "n_zero_train_sd": 4,
+  "KSWIN_def": {
+   "A": {
+    "mean_pi": 0.6776,
+    "k": 12,
+    "mean_pi_nonzero_sd": 0.8862
+   },
+   "D": {
+    "mean_pi": 0.6847,
+    "k": 12,
+    "mean_pi_nonzero_sd": 0.8954
+   },
+   "F": {
+    "mean_pi": 0.6753,
+    "k": 12,
+    "mean_pi_nonzero_sd": 0.8831
+   },
+   "E": {
+    "mean_pi": 0.6812,
+    "k": 12,
+    "mean_pi_nonzero_sd": 0.8908
+   },
+   "B": {
+    "mean_pi": 0.6459,
+    "k": 11,
+    "mean_pi_nonzero_sd": 0.8446
+   }
+  },
+  "KSWIN_aN": {
+   "A": {
+    "mean_pi": 0.4635,
+    "k": 8,
+    "mean_pi_nonzero_sd": 0.6062
+   },
+   "D": {
+    "mean_pi": 0.4659,
+    "k": 8,
+    "mean_pi_nonzero_sd": 0.6092
+   },
+   "F": {
+    "mean_pi": 0.4624,
+    "k": 8,
+    "mean_pi_nonzero_sd": 0.6046
+   },
+   "E": {
+    "mean_pi": 0.1165,
+    "k": 2,
+    "mean_pi_nonzero_sd": 0.1523
+   },
+   "B": {
+    "mean_pi": 0.0024,
+    "k": 0,
+    "mean_pi_nonzero_sd": 0.0031
+   }
+  },
+  "CUSUM_def": {
+   "A": {
+    "mean_pi": 1.0,
+    "k": 17,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "D": {
+    "mean_pi": 1.0,
+    "k": 17,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "F": {
+    "mean_pi": 1.0,
+    "k": 17,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "E": {
+    "mean_pi": 0.8824,
+    "k": 15,
+    "mean_pi_nonzero_sd": 0.8462
+   },
+   "B": {
+    "mean_pi": 0.8059,
+    "k": 14,
+    "mean_pi_nonzero_sd": 0.7462
+   }
+  },
+  "CUSUM_emp": {
+   "A": {
+    "mean_pi": 0.8824,
+    "k": 15,
+    "mean_pi_nonzero_sd": 0.8462
+   },
+   "D": {
+    "mean_pi": 0.8918,
+    "k": 15,
+    "mean_pi_nonzero_sd": 0.8585
+   },
+   "F": {
+    "mean_pi": 0.8824,
+    "k": 15,
+    "mean_pi_nonzero_sd": 0.8462
+   },
+   "E": {
+    "mean_pi": 0.7718,
+    "k": 13,
+    "mean_pi_nonzero_sd": 0.7015
+   },
+   "B": {
+    "mean_pi": 0.6824,
+    "k": 12,
+    "mean_pi_nonzero_sd": 0.5846
+   }
+  }
+ },
+ "CIC": {
+  "n": 41,
+  "kswin_kcrit_aN": 19,
+  "kswin_kcrit_default": 14,
+  "h_emp_median": 14.105,
+  "h_emp_min": 11.5021,
+  "h_emp_max": 21.8485,
+  "h_default": 10.3295,
+  "n_zero_train_sd": 0,
+  "KSWIN_def": {
+   "A": {
+    "mean_pi": 0.9166,
+    "k": 38,
+    "mean_pi_nonzero_sd": 0.9166
+   },
+   "D": {
+    "mean_pi": 0.9259,
+    "k": 38,
+    "mean_pi_nonzero_sd": 0.9259
+   },
+   "F": {
+    "mean_pi": 0.9376,
+    "k": 39,
+    "mean_pi_nonzero_sd": 0.9376
+   },
+   "E": {
+    "mean_pi": 0.88,
+    "k": 36,
+    "mean_pi_nonzero_sd": 0.88
+   },
+   "B": {
+    "mean_pi": 0.6376,
+    "k": 25,
+    "mean_pi_nonzero_sd": 0.6376
+   }
+  },
+  "KSWIN_aN": {
+   "A": {
+    "mean_pi": 0.7707,
+    "k": 31,
+    "mean_pi_nonzero_sd": 0.7707
+   },
+   "D": {
+    "mean_pi": 0.7878,
+    "k": 31,
+    "mean_pi_nonzero_sd": 0.7878
+   },
+   "F": {
+    "mean_pi": 0.7824,
+    "k": 32,
+    "mean_pi_nonzero_sd": 0.7824
+   },
+   "E": {
+    "mean_pi": 0.5171,
+    "k": 20,
+    "mean_pi_nonzero_sd": 0.5171
+   },
+   "B": {
+    "mean_pi": 0.0137,
+    "k": 0,
+    "mean_pi_nonzero_sd": 0.0137
+   }
+  },
+  "CUSUM_def": {
+   "A": {
+    "mean_pi": 1.0,
+    "k": 41,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "D": {
+    "mean_pi": 1.0,
+    "k": 41,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "F": {
+    "mean_pi": 1.0,
+    "k": 41,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "E": {
+    "mean_pi": 0.9429,
+    "k": 41,
+    "mean_pi_nonzero_sd": 0.9429
+   },
+   "B": {
+    "mean_pi": 0.8512,
+    "k": 36,
+    "mean_pi_nonzero_sd": 0.8512
+   }
+  },
+  "CUSUM_emp": {
+   "A": {
+    "mean_pi": 0.9756,
+    "k": 40,
+    "mean_pi_nonzero_sd": 0.9756
+   },
+   "D": {
+    "mean_pi": 0.9756,
+    "k": 40,
+    "mean_pi_nonzero_sd": 0.9756
+   },
+   "F": {
+    "mean_pi": 0.9761,
+    "k": 40,
+    "mean_pi_nonzero_sd": 0.9761
+   },
+   "E": {
+    "mean_pi": 0.8146,
+    "k": 33,
+    "mean_pi_nonzero_sd": 0.8146
+   },
+   "B": {
+    "mean_pi": 0.5502,
+    "k": 21,
+    "mean_pi_nonzero_sd": 0.5502
+   }
+  }
+ },
+ "CESNET": {
+  "n": 322,
+  "kswin_kcrit_aN": 19,
+  "kswin_kcrit_default": 14,
+  "h_emp_median": 10.2946,
+  "h_emp_min": 8.5934,
+  "h_emp_max": 14.2262,
+  "h_default": 9.9241,
+  "n_zero_train_sd": 0,
+  "KSWIN_def": {
+   "A": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "D": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "F": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "E": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "B": {
+    "mean_pi": 0.9924,
+    "k": 322,
+    "mean_pi_nonzero_sd": 0.9924
+   }
+  },
+  "KSWIN_aN": {
+   "A": {
+    "mean_pi": 0.9995,
+    "k": 322,
+    "mean_pi_nonzero_sd": 0.9995
+   },
+   "D": {
+    "mean_pi": 0.997,
+    "k": 322,
+    "mean_pi_nonzero_sd": 0.997
+   },
+   "F": {
+    "mean_pi": 0.9966,
+    "k": 322,
+    "mean_pi_nonzero_sd": 0.9966
+   },
+   "E": {
+    "mean_pi": 0.9947,
+    "k": 321,
+    "mean_pi_nonzero_sd": 0.9947
+   },
+   "B": {
+    "mean_pi": 0.0163,
+    "k": 0,
+    "mean_pi_nonzero_sd": 0.0163
+   }
+  },
+  "CUSUM_def": {
+   "A": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "D": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "F": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "E": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "B": {
+    "mean_pi": 0.6733,
+    "k": 211,
+    "mean_pi_nonzero_sd": 0.6733
+   }
+  },
+  "CUSUM_emp": {
+   "A": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "D": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "F": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "E": {
+    "mean_pi": 1.0,
+    "k": 322,
+    "mean_pi_nonzero_sd": 1.0
+   },
+   "B": {
+    "mean_pi": 0.6542,
+    "k": 208,
+    "mean_pi_nonzero_sd": 0.6542
+   }
+  }
+ }
+}

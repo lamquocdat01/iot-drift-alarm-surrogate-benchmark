@@ -1,0 +1,257 @@
+{
+ "dataset": "UNSW",
+ "detector": "HDDM_A",
+ "n": 17,
+ "ladder": {
+  "A": {
+   "mean_pi": 0.4706,
+   "k": 8,
+   "n": 17,
+   "holds_alpha": false,
+   "alarms_per_device_day": 0.0993,
+   "pi_by_device": {
+    "Smart Things": 1.0,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 1.0,
+    "TP-Link Cam": 1.0,
+    "Samsung SmartCam": 1.0,
+    "Dropcam": 1.0,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 1.0,
+    "Belkin Wemo switch": 0.0,
+    "TP-Link Smart plug": 0.0,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 1.0,
+    "Netatmo weather": 0.0,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 1.0,
+    "PIX-STAR frame": 0.0
+   }
+  },
+  "D": {
+   "mean_pi": 0.4438,
+   "k": 8,
+   "n": 17,
+   "holds_alpha": false,
+   "alarms_per_device_day": 0.1076,
+   "pi_by_device": {
+    "Smart Things": 0.915,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 1.0,
+    "TP-Link Cam": 1.0,
+    "Samsung SmartCam": 1.0,
+    "Dropcam": 1.0,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 1.0,
+    "Belkin Wemo switch": 0.0,
+    "TP-Link Smart plug": 0.0,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 0.74,
+    "Netatmo weather": 0.0,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 0.89,
+    "PIX-STAR frame": 0.0
+   }
+  },
+  "F": {
+   "mean_pi": 0.4159,
+   "k": 7,
+   "n": 17,
+   "holds_alpha": false,
+   "alarms_per_device_day": 0.0969,
+   "pi_by_device": {
+    "Smart Things": 0.96,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 1.0,
+    "TP-Link Cam": 1.0,
+    "Samsung SmartCam": 1.0,
+    "Dropcam": 1.0,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 1.0,
+    "Belkin Wemo switch": 0.0,
+    "TP-Link Smart plug": 0.0,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 0.11,
+    "Netatmo weather": 0.0,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 1.0,
+    "PIX-STAR frame": 0.0
+   }
+  },
+  "E": {
+   "mean_pi": 0.2941,
+   "k": 5,
+   "n": 17,
+   "holds_alpha": false,
+   "alarms_per_device_day": 0.0294,
+   "pi_by_device": {
+    "Smart Things": 0.0,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 0.0,
+    "TP-Link Cam": 1.0,
+    "Samsung SmartCam": 1.0,
+    "Dropcam": 1.0,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 1.0,
+    "Belkin Wemo switch": 0.0,
+    "TP-Link Smart plug": 0.0,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 0.0,
+    "Netatmo weather": 0.0,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 1.0,
+    "PIX-STAR frame": 0.0
+   }
+  },
+  "B": {
+   "mean_pi": 0.0,
+   "k": 0,
+   "n": 17,
+   "holds_alpha": true,
+   "alarms_per_device_day": 0.0,
+   "pi_by_device": {
+    "Smart Things": 0.0,
+    "Amazon Echo": 0.0,
+    "Netatmo Welcome": 0.0,
+    "TP-Link Cam": 0.0,
+    "Samsung SmartCam": 0.0,
+    "Dropcam": 0.0,
+    "Insteon Camera": 0.0,
+    "Withings Baby Monitor": 0.0,
+    "Belkin Wemo switch": 0.0,
+    "TP-Link Smart plug": 0.0,
+    "iHome": 0.0,
+    "Belkin Wemo motion": 0.0,
+    "Netatmo weather": 0.0,
+    "Withings Aura": 0.0,
+    "LiFX Bulb": 0.0,
+    "Triby Speaker": 0.0,
+    "PIX-STAR frame": 0.0
+   }
+  }
+ },
+ "decomp": {
+  "D_minus_F": {
+   "mean": 0.0279,
+   "boot95": [
+    -0.0209,
+    0.1086
+   ]
+  },
+  "F_minus_E": {
+   "mean": 0.1218,
+   "boot95": [
+    0.0,
+    0.2935
+   ]
+  },
+  "E_minus_B": {
+   "mean": 0.2941,
+   "boot95": [
+    0.0588,
+    0.5294
+   ]
+  },
+  "A_minus_D": {
+   "mean": 0.0268,
+   "boot95": [
+    0.0,
+    0.0638
+   ]
+  }
+ },
+ "pi_D_distribution": {
+  "ge_0.9": 6,
+  "le_0.1": 9,
+  "between": 2
+ },
+ "icc_source": "q1p_V",
+ "spearman_icc_piA": 0.6761,
+ "spearman_icc_piD": 0.6464,
+ "n13": {
+  "ladder": {
+   "A": {
+    "mean_pi": 0.6154,
+    "k": 8,
+    "n": 13,
+    "holds_alpha": false
+   },
+   "D": {
+    "mean_pi": 0.5804,
+    "k": 8,
+    "n": 13,
+    "holds_alpha": false
+   },
+   "F": {
+    "mean_pi": 0.5438,
+    "k": 7,
+    "n": 13,
+    "holds_alpha": false
+   },
+   "E": {
+    "mean_pi": 0.3846,
+    "k": 5,
+    "n": 13,
+    "holds_alpha": false
+   },
+   "B": {
+    "mean_pi": 0.0,
+    "k": 0,
+    "n": 13,
+    "holds_alpha": true
+   }
+  },
+  "decomp": {
+   "D_minus_F": 0.0365,
+   "F_minus_E": 0.1592,
+   "E_minus_B": 0.3846,
+   "A_minus_D": 0.035
+  }
+ },
+ "poscontrol": {
+  "level": {
+   "1": {
+    "P_after": 0.2729,
+    "P_early": 0.1741,
+    "median_delay_min": 2172.0,
+    "n_after_runs": 232
+   },
+   "2": {
+    "P_after": 0.2682,
+    "P_early": 0.1847,
+    "median_delay_min": 1136.0,
+    "n_after_runs": 228
+   },
+   "4": {
+    "P_after": 0.3247,
+    "P_early": 0.1847,
+    "median_delay_min": 516.0,
+    "n_after_runs": 276
+   }
+  },
+  "cluster": {
+   "1": {
+    "P_after": 0.2259,
+    "P_early": 0.2141,
+    "median_delay_min": 4486.5,
+    "n_after_runs": 192
+   },
+   "2": {
+    "P_after": 0.2306,
+    "P_early": 0.2141,
+    "median_delay_min": 3573.0,
+    "n_after_runs": 196
+   },
+   "4": {
+    "P_after": 0.2353,
+    "P_early": 0.2071,
+    "median_delay_min": 2909.0,
+    "n_after_runs": 200
+   }
+  }
+ }
+}

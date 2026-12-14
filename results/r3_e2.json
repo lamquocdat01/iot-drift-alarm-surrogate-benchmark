@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "spec_sha256": "14a74e3c9698740bc2be0b408e9a296e2c9c80252f7ff3b45a09f6a0f8363434",
+  "script_sha256": "0607dfc72f62c85a09b664be9f8b9224e6555e963b3b009e0c69afe65148661b",
+  "finished": "2026-12-14 07:02:31 +0700"
+ },
+ "R": 50,
+ "UNSW": {
+  "n": 17,
+  "n_zero_train_sd": 4,
+  "mean_pi": {
+   "CUSUM_own_A": 0.7059,
+   "CUSUM_own_D": 0.7059,
+   "CUSUM_own_F": 0.7059,
+   "CUSUM_own_E": 0.6824,
+   "CUSUM_own_B": 0.3271,
+   "CUSUM_B": 0.8035,
+   "CTMday_B": 0.0,
+   "CUSUM_Bstar": 0.58,
+   "CTMday_Bstar": 0.0
+  },
+  "k": {
+   "CUSUM_own_A": 12,
+   "CUSUM_own_D": 12,
+   "CUSUM_own_F": 12,
+   "CUSUM_own_E": 12,
+   "CUSUM_own_B": 5,
+   "CUSUM_B": 14,
+   "CTMday_B": 0,
+   "CUSUM_Bstar": 8,
+   "CTMday_Bstar": 0
+  },
+  "mean_pi_nonzero_sd": {
+   "CUSUM_own_A": 0.9231,
+   "CUSUM_own_D": 0.9231,
+   "CUSUM_own_F": 0.9231,
+   "CUSUM_own_E": 0.8923,
+   "CUSUM_own_B": 0.4277,
+   "CUSUM_B": 0.7431,
+   "CTMday_B": 0.0,
+   "CUSUM_Bstar": 0.4508,
+   "CTMday_Bstar": 0.0
+  }
+ },
+ "CIC": {
+  "n": 41,
+  "n_zero_train_sd": 0,
+  "mean_pi": {
+   "CUSUM_own_A": 1.0,
+   "CUSUM_own_D": 1.0,
+   "CUSUM_own_F": 1.0,
+   "CUSUM_own_E": 0.9239,
+   "CUSUM_own_B": 0.4254,
+   "CUSUM_B": 0.8644,
+   "CTMday_B": 0.0,
+   "CUSUM_Bstar": 0.4498,
+   "CTMday_Bstar": 0.0
+  },
+  "k": {
+   "CUSUM_own_A": 41,
+   "CUSUM_own_D": 41,
+   "CUSUM_own_F": 41,
+   "CUSUM_own_E": 38,
+   "CUSUM_own_B": 16,
+   "CUSUM_B": 36,
+   "CTMday_B": 0,
+   "CUSUM_Bstar": 17,
+   "CTMday_Bstar": 0
+  },
+  "mean_pi_nonzero_sd": {
+   "CUSUM_own_A": 1.0,
+   "CUSUM_own_D": 1.0,
+   "CUSUM_own_F": 1.0,
+   "CUSUM_own_E": 0.9239,
+   "CUSUM_own_B": 0.4254,
+   "CUSUM_B": 0.8644,
+   "CTMday_B": 0.0,
+   "CUSUM_Bstar": 0.4498,
+   "CTMday_Bstar": 0.0
+  }
+ },
+ "CESNET": {
+  "n": 322,
+  "n_zero_train_sd": 0,
+  "mean_pi": {
+   "CUSUM_own_A": 1.0,
+   "CUSUM_own_D": 1.0,
+   "CUSUM_own_F": 1.0,
+   "CUSUM_own_E": 1.0,
+   "CUSUM_own_B": 0.0948,
+   "CUSUM_B": 0.6716,
+   "CTMday_B": 0.224,
+   "CUSUM_Bstar": 0.1176,
+   "CTMday_Bstar": 0.0009
+  },
+  "k": {
+   "CUSUM_own_A": 322,
+   "CUSUM_own_D": 322,
+   "CUSUM_own_F": 322,
+   "CUSUM_own_E": 322,
+   "CUSUM_own_B": 4,
+   "CUSUM_B": 209,
+   "CTMday_B": 74,
+   "CUSUM_Bstar": 2,
+   "CTMday_Bstar": 0
+  },
+  "mean_pi_nonzero_sd": {
+   "CUSUM_own_A": 1.0,
+   "CUSUM_own_D": 1.0,
+   "CUSUM_own_F": 1.0,
+   "CUSUM_own_E": 1.0,
+   "CUSUM_own_B": 0.0948,
+   "CUSUM_B": 0.6716,
+   "CTMday_B": 0.224,
+   "CUSUM_Bstar": 0.1176,
+   "CTMday_Bstar": 0.0009
+  }
+ }
+}

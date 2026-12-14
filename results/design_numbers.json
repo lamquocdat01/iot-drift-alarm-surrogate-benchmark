@@ -1,0 +1,172 @@
+{
+ "numbers": [
+  {
+   "key": "UnswListed",
+   "value": 21,
+   "display": "21",
+   "source": "UNSW agg_1min.npz: number of IoT devices aggregated (pilot_aggregate.py DEV)"
+  },
+  {
+   "key": "UnswN",
+   "value": 17,
+   "display": "17",
+   "source": "UNSW score cache: devices with traffic in at least MIN_ACT of minutes"
+  },
+  {
+   "key": "UnswExclNum",
+   "value": 4,
+   "display": "4",
+   "source": "UnswListed - UnswN"
+  },
+  {
+   "key": "MinAct",
+   "value": 10,
+   "display": "10",
+   "source": "h15lib.MIN_ACT (percent of minutes)"
+  },
+  {
+   "key": "UnswDays",
+   "value": 19,
+   "display": "19",
+   "source": "UNSW agg_1min.npz days"
+  },
+  {
+   "key": "UnswStart",
+   "value": "16-09-23",
+   "display": "23 September 2016",
+   "source": "UNSW agg_1min.npz first day"
+  },
+  {
+   "key": "UnswEnd",
+   "value": "16-10-11",
+   "display": "11 October 2016",
+   "source": "UNSW agg_1min.npz last day"
+  },
+  {
+   "key": "UnswTrainDays",
+   "value": 3,
+   "display": "3",
+   "source": "UNSW score cache ntrain"
+  },
+  {
+   "key": "UnswMonDays",
+   "value": 16,
+   "display": "16",
+   "source": "UnswDays - UnswTrainDays"
+  },
+  {
+   "key": "UnswDegenNum",
+   "value": 4,
+   "display": "4",
+   "source": "UNSW score cache: devices with a constant training score"
+  },
+  {
+   "key": "CicN",
+   "value": 41,
+   "display": "41",
+   "source": "CIC score cache: retained devices"
+  },
+  {
+   "key": "CicNtrain",
+   "value": 5,
+   "display": "5",
+   "source": "CIC score cache ntrain"
+  },
+  {
+   "key": "CicUsableDays",
+   "value": 19,
+   "display": "19",
+   "source": "CIC agg_1min.npz days (one daily capture of the benign Active state each)"
+  },
+  {
+   "key": "CicActiveFiles",
+   "value": 19,
+   "display": "19",
+   "source": "CIC agg_1min.npz days (one daily capture each)"
+  },
+  {
+   "key": "CicMonDays",
+   "value": 14,
+   "display": "14",
+   "source": "CicUsableDays - CicNtrain"
+  },
+  {
+   "key": "CicCutoff",
+   "value": "2021-12-07",
+   "display": "7 December 2021",
+   "source": "CIC agg_1min.npz last day"
+  },
+  {
+   "key": "DayStart",
+   "value": 4,
+   "display": "04:00",
+   "source": "cic_aggregate.py OFF: start of the day grid (UTC)"
+  },
+  {
+   "key": "CicPhaseHours",
+   "value": 6,
+   "display": "6",
+   "source": "bench_data.get CIC window length (minutes 540-900)"
+  },
+  {
+   "key": "CicPhaseStart",
+   "value": 780,
+   "display": "13:00",
+   "source": "DayStart + 540 minutes (UTC)"
+  },
+  {
+   "key": "CesSeries",
+   "value": 322,
+   "display": "322",
+   "source": "CESNET score cache: series with status ok"
+  },
+  {
+   "key": "Trees",
+   "value": 200,
+   "display": "200",
+   "source": "h15lib.load_scores IsolationForest(n_estimators=200)"
+  },
+  {
+   "key": "Eps",
+   "value": 0.92,
+   "display": "0.92",
+   "source": "h15lib.EPS (power betting function)"
+  },
+  {
+   "key": "SimTfourPowerMax",
+   "value": 0.0415,
+   "display": "0.042",
+   "source": "s1c2_selfcheck.json: max T4_power P_alarm_within_m2"
+  },
+  {
+   "key": "DevBTfourAlarms",
+   "value": 0,
+   "display": "0",
+   "source": "s1c2_selfcheck.json: devices with an alarm in any variant"
+  },
+  {
+   "key": "DevBTfourN",
+   "value": 17,
+   "display": "17",
+   "source": "s1c2_selfcheck.json: number of UNSW devices"
+  },
+  {
+   "key": "NuOneCycle",
+   "value": 19,
+   "display": "19",
+   "source": "Proposition S1 with m = 1: nu >= 1/alpha - 1"
+  },
+  {
+   "key": "BoundNuOneZeroMone",
+   "value": 0.55,
+   "display": "0.55",
+   "source": "Proposition S1: alpha (nu + 1) with nu = 10"
+  },
+  {
+   "key": "NAmend",
+   "value": 18,
+   "display": "18",
+   "source": "number of entries of the amendment log of the two design specifications v1 and v2 (not in the public package; available on request)"
+  }
+ ]
+}

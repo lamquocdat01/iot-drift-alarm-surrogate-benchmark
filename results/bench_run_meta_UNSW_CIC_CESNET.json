@@ -1,0 +1,22 @@
+{
+ "spec_sha256": "fbfaf7df9157d32f7409b61f3010d4da64dfe6e30ff2fb1f33bb4d0a69eb302b",
+ "bench_run_sha256": "0417f0b69ab90af4b86ddecdd46ec481a89ed18022183efe2c14c51645e1740b",
+ "bench_lib_sha256": "ba71d8cd0a0ce15f322c24968486e06f811bf5f6c9442cbc875e0e7e509902ca",
+ "bench_data_sha256": "7b48bc8d03451174a5bf56cf367f252607f3dab8a38c89d21e058efbff2b4a34",
+ "h15lib_sha256": "2d5c5d6c47888cfc27acb9048036601dd1be9bb496b80343438c06ef13111b71",
+ "pa1_pilot_sha256": "4a76d29a68522520d1349eba463cf4a9103510a90dd71d22712da09ec26cddfd",
+ "seed": 20261211,
+ "R": {
+  "UNSW": 200,
+  "CIC": 200,
+  "CESNET": 100
+ },
+ "R_pc": 50,
+ "wall_s": 14135.8,
+ "datasets": [
+  "UNSW",
+  "CIC",
+  "CESNET"
+ ],
+ "finished": "2026-12-13 01:02:29"
+}

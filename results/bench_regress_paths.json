@@ -1,0 +1,35 @@
+{
+ "UNSW": {
+  "root": "$H15_ROOT_UNSW",
+  "src_sha256": "ffaa5711cf81fa20036163386e4f43f1acba9b29da1cec7f6d45c353def047c0",
+  "n": 17,
+  "pibar_new": {
+   "E": 0.6094117647058823,
+   "B": 0.050882352941176476
+  },
+  "pibar_pa1": {
+   "E": 0.6094117647058823,
+   "B": 0.050882352941176476
+  },
+  "max_abs_diff_device": 0.0,
+  "match": true
+ },
+ "CIC": {
+  "root": "$H15_ROOT_CIC",
+  "src_sha256": "2a1645020a77fbc9aa056f2735db6e1a29d8a39fa17a455b567459d3d7c3d966",
+  "n": 41,
+  "pibar_new": {
+   "E": 0.6001219512195122,
+   "B": 0.047926829268292684
+  },
+  "pibar_pa1": {
+   "E": 0.6001219512195122,
+   "B": 0.047926829268292684
+  },
+  "max_abs_diff_device": 0.0,
+  "match": true
+ },
+ "verdict": "MATCH",
+ "script_sha256": "fe9f56c05ee9c516bf83ff135de178d02bbd77b63348d39ac316d0277050c5f3",
+ "runtime_s": 81.8
+}

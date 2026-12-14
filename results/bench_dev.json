@@ -1,0 +1,55 @@
+{
+ "label": "DEV",
+ "date": "2026-12-12 15:37:39",
+ "kswin_selfcheck": {
+  "match": 12,
+  "n": 12,
+  "kcrit_of_30": 14
+ },
+ "dev_UNSW_A_R20": {
+  "ADWIN": {
+   "mean_pi": 0.7059,
+   "k": 12,
+   "n": 17
+  },
+  "KSWIN": {
+   "mean_pi": 0.6794,
+   "k": 12,
+   "n": 17
+  },
+  "PageHinkley": {
+   "mean_pi": 0.5882,
+   "k": 10,
+   "n": 17
+  },
+  "CUSUM": {
+   "mean_pi": 1.0,
+   "k": 17,
+   "n": 17
+  }
+ },
+ "cusum_h": {
+  "UNSW": 11.849214678157347,
+  "CIC": 10.329488859592823,
+  "CESNET": 9.924083682024847
+ },
+ "sec_per_stream_8det": {
+  "UNSW": 2.582,
+  "CIC": 0.268,
+  "CESNET": 0.103
+ },
+ "n_devices": {
+  "UNSW": 17,
+  "CIC": 41,
+  "CESNET": 322
+ },
+ "cpu_hours_est": {
+  "UNSW": 9.77,
+  "CIC": 2.44,
+  "CESNET": 1.85,
+  "CESNET_R100": 3.69,
+  "PC_UNSW_R50": 3.66,
+  "PC_CIC_R50": 0.92
+ },
+ "runtime_s": 241.9
+}

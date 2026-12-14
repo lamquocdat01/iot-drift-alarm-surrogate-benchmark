@@ -1,0 +1,153 @@
+{
+ "a": {
+  "rule": "< 4/8 detectors with TDR_W(0; D) >= 0.20 on both datasets",
+  "values": {
+   "ADWIN": {
+    "UNSW": 0.3482,
+    "CIC": 0.1727
+   },
+   "KSWIN": {
+    "UNSW": 0.44,
+    "CIC": 0.4805
+   },
+   "PageHinkley": {
+    "UNSW": 0.1859,
+    "CIC": 0.0727
+   },
+   "HDDM_A": {
+    "UNSW": 0.1141,
+    "CIC": 0.0502
+   },
+   "HDDM_W": {
+    "UNSW": 0.0,
+    "CIC": 0.0005
+   },
+   "CUSUM": {
+    "UNSW": 0.6659,
+    "CIC": 0.4551
+   },
+   "CTM_power": {
+    "UNSW": 0.1765,
+    "CIC": 0.1434
+   },
+   "CTM_day": {
+    "UNSW": 0.0,
+    "CIC": 0.0
+   }
+  },
+  "qualifying": [
+   "KSWIN",
+   "CUSUM"
+  ],
+  "count": 2,
+  "count_by_dataset": {
+   "UNSW": 3,
+   "CIC": 2
+  },
+  "occurs": true
+ },
+ "b": {
+  "rule": "< 4/8 detectors with [TDR_W(0; D) - TDR_W(0; B)] >= 0.15 on both datasets",
+  "values": {
+   "ADWIN": {
+    "UNSW": 0.3482,
+    "CIC": 0.1727
+   },
+   "KSWIN": {
+    "UNSW": 0.0918,
+    "CIC": 0.2854
+   },
+   "PageHinkley": {
+    "UNSW": 0.1859,
+    "CIC": 0.0727
+   },
+   "HDDM_A": {
+    "UNSW": 0.1141,
+    "CIC": 0.0502
+   },
+   "HDDM_W": {
+    "UNSW": 0.0,
+    "CIC": 0.0005
+   },
+   "CUSUM": {
+    "UNSW": 0.0694,
+    "CIC": 0.0263
+   },
+   "CTM_power": {
+    "UNSW": 0.1765,
+    "CIC": 0.1336
+   },
+   "CTM_day": {
+    "UNSW": 0.0,
+    "CIC": 0.0
+   }
+  },
+  "qualifying": [
+   "ADWIN"
+  ],
+  "count": 1,
+  "count_by_dataset": {
+   "UNSW": 3,
+   "CIC": 2
+  },
+  "occurs": true
+ },
+ "c": {
+  "rule": "Kendall tau-b between the B ranking and the D ranking > 0.50 on either dataset (level form, delta = 4)",
+  "tau_b": {
+   "UNSW": 0.9286,
+   "CIC": 0.9286
+  },
+  "occurs": true
+ },
+ "verdict": "STOP",
+ "verdict_line": "G-M1 STOP: (a) occurs [2/8], (b) occurs [1/8], (c) occurs [tau {'UNSW': 0.9286, 'CIC': 0.9286}]",
+ "meta": {
+  "date": "2026-12-13T18:04+07:00",
+  "spec_sha256": "a22bcf226da6af3bfd8131a4dc45658b65710c7713599579b7d08fbe11c53746",
+  "scripts_sha256": {
+   "m1_lib.py": "e4946b0c5daa2bc70c3bf9d349abdff596e66894d51e0d3a9e64a8bba174ec40",
+   "m1_run.py": "5a055d9218e950d570a5db7fbf73bdfb3fefc0572eab7b8199c754fc3311b345",
+   "m1_tables.py": "ac9e27c0d9b794bbc6dc9ab9786ddea100186ddb60d30810c00b1c03135442d4",
+   "m1_regress.py": "d40b4e03ef38e01831a40b5b968942fde23b70dbfa4f213c8a3edb3c9cd6ac2f",
+   "bench_lib.py": "ba71d8cd0a0ce15f322c24968486e06f811bf5f6c9442cbc875e0e7e509902ca",
+   "bench_data.py": "7b48bc8d03451174a5bf56cf367f252607f3dab8a38c89d21e058efbff2b4a34",
+   "bench_run.py": "0417f0b69ab90af4b86ddecdd46ec481a89ed18022183efe2c14c51645e1740b",
+   "h15lib.py": "2d5c5d6c47888cfc27acb9048036601dd1be9bb496b80343438c06ef13111b71",
+   "pa1_pilot.py": "4a76d29a68522520d1349eba463cf4a9103510a90dd71d22712da09ec26cddfd"
+  },
+  "data_sha256": {
+   "UNSW": "ffaa5711cf81fa20036163386e4f43f1acba9b29da1cec7f6d45c353def047c0",
+   "CIC": "2a1645020a77fbc9aa056f2735db6e1a29d8a39fa17a455b567459d3d7c3d966"
+  },
+  "raw_sha256": {
+   "UNSW": "e667815d06a530134d9d126331a45b0cc8274a0e49a289b07e1688bccfe9b063",
+   "CIC": "83a2af02d6d78f1ea1dc99793f8ad67cfdfcb25b89af30d2087bb005fba194bf"
+  },
+  "regress": "MATCH",
+  "run_meta": {
+   "spec_sha256": "a22bcf226da6af3bfd8131a4dc45658b65710c7713599579b7d08fbe11c53746",
+   "m1_run_sha256": "5a055d9218e950d570a5db7fbf73bdfb3fefc0572eab7b8199c754fc3311b345",
+   "m1_lib_sha256": "e4946b0c5daa2bc70c3bf9d349abdff596e66894d51e0d3a9e64a8bba174ec40",
+   "bench_lib_sha256": "ba71d8cd0a0ce15f322c24968486e06f811bf5f6c9442cbc875e0e7e509902ca",
+   "bench_data_sha256": "7b48bc8d03451174a5bf56cf367f252607f3dab8a38c89d21e058efbff2b4a34",
+   "bench_run_sha256": "0417f0b69ab90af4b86ddecdd46ec481a89ed18022183efe2c14c51645e1740b",
+   "h15lib_sha256": "2d5c5d6c47888cfc27acb9048036601dd1be9bb496b80343438c06ef13111b71",
+   "pa1_pilot_sha256": "4a76d29a68522520d1349eba463cf4a9103510a90dd71d22712da09ec26cddfd",
+   "seed": 20261213,
+   "R_pc": 50,
+   "wall_s": 7954.6,
+   "datasets": [
+    "UNSW",
+    "CIC"
+   ],
+   "finished": "2026-12-13 18:04:31"
+  },
+  "thresholds": {
+   "a": 0.2,
+   "b": 0.15,
+   "c": 0.5,
+   "min_detectors": 4
+  }
+ }
+}

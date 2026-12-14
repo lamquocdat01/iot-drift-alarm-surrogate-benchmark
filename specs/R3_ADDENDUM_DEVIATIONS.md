@@ -1,0 +1,6 @@
+# Deviations from R3_ADDENDUM_SPEC.md (SHA-256 14a74e3c9698740bc2be0b408e9a296e2c9c80252f7ff3b45a09f6a0f8363434)
+
+| # | Recorded (UTC+7) | Analysis | Deviation | Effect |
+|---|---|---|---|---|
+| 1 | 2026-12-14, after the first E5 run | E5 | On CIC the daily window has 360 minutes, so the window lengths "6 hours" and "one day" coincide. The list of windows (60, 360, 360) contained 360 twice, and the counter of alarms in the window on the real stream A was incremented twice per replication, giving values above 1 for the 360-minute window on CIC. The placebo backgrounds D and B were not affected (each value was appended twice to a list whose mean is unchanged), nor was any UNSW value. Fix in `r3_run.py`: the window list is de-duplicated (`sorted({60, 360, W})`). E5 was rerun in full with the same seeds; the first output is kept by the authors (not in the public package) and is not used. | No number from the superseded file is reported. |
+| 2 | 2026-12-14 09:40 | E3 | The optional nested-surrogate analysis E3 (F and E applied to a day permutation, all eight detectors) had a machine-time budget of 2 h. After 1 h 43 min it had completed 221 of 760 tasks, so it was stopped without output. | E3 is not reported; the text does not interpret D-F on CESNET and states that the rungs are parallel, not nested. |
